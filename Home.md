@@ -1,6 +1,6 @@
 # C code
 
-Lenguaje imperativo estructurado.
+Lenguaje de proposito general.
 
 Compilado.
 
