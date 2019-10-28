@@ -1,1 +1,4 @@
-C code wiki!
+# C code
+
+Lenguaje imperativo estructurado
+
