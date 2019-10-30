@@ -48,7 +48,7 @@ static void Change(Configuraion_Settings * Set){
 ```
 ```C
 //*.. .c file .*//
-Change(mySettings); // Error! Todo es secreto
+Change(&mySettings); // Error! Todo es secreto
    // Definido en .c
 #endif
 ```
