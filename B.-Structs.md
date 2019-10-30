@@ -1,0 +1,51 @@
+tipos compuestos formados por elementos heterogéneos
+
+Se declaran con la palabra reservada struct−Cada elemento tiene un identificador y un tipo−Accedemos a los elementos con el operador punto .
+
+```C
+#includen <stdio.h>
+int main( int argc, char * argv[]) {
+   struct Position{
+      int x; int y; };
+   struct Position pos = { 10, -15 };
+
+   printf("Position x=%d y=%d\n",  pos.x, pos.y);
+   return 0;
+}
+```
+
+```C
+#includen <stdio.h>
+int main( int argc, char * argv[]) {
+   typedef struct {
+      int x; int y; 
+      } Position;
+
+   Position pos = { 10, -15 };
+
+   printf("Position x=%d y=%d\n",  
+      pos.x, 
+      pos.y);
+   return 0;
+}
+```
+
+En sistemas que escalen es más conveniente usar punteros, osea, "siempre".
+```C
+#includen <stdio.h>
+int main( int argc, char * argv[]) {
+   typedef struct {
+      int x; int y; 
+      } Position;
+
+   Position * pos = malloc( sizeof(Position));;
+   
+   pos->x = 10;
+   pos->y = 20;
+
+   printf("Position x=%d y=%d\n",  
+      pos->x, 
+      pos->y);
+   return 0;
+}
+```
