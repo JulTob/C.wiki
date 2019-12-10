@@ -1,4 +1,7 @@
 # C code
+> ## Programming Language
+
+Weakly typed and all processes are functions. 🤦‍
 
 Lenguaje de proposito general.
 
