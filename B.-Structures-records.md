@@ -1,3 +1,6 @@
+# Structures 
+## records
+
 tipos compuestos formados por elementos heterogéneos
 
 Se declaran con la palabra reservada struct−Cada elemento tiene un identificador y un tipo−Accedemos a los elementos con el operador punto .
