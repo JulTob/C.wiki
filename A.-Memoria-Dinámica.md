@@ -1,3 +1,5 @@
+# Dynamic Memory ,Heap
+
 ### `<stdlib.h>`
 * `malloc() `
 reserva una cantidad determinada de bytes en tiempo de ejecución
@@ -13,4 +15,9 @@ int * buff = malloc( sizeof(int) * 64);
 // ...
 free(buff);
 
+
+
+int * buffer = (int*) malloc(sizeof(int) * 64);
+…
+free( buffer);
 ```
