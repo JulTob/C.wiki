@@ -9,6 +9,7 @@ b: boolean;
 'image
 
 -- Size
+'size
 ---- Size in bits of memory
 put_Line("Boolean bits size: " & b'size'image);        -- Var size: 8 bits
 put_Line("Boolean bits size: " & boolean'size'image);  -- 1 bit
