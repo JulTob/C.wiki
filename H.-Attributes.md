@@ -30,8 +30,26 @@ put_Line("Long Float bits size: " & Long_Float'size'image); -- 64
 put_Line("Very Long bits size: " & Long_Long_Float'size'image); --128
 
 
+-- First & Last
+put_Line( "First integer is " & integer'first'img );
+put_Line( "Last integer is " & integer'last'img );
+
+-- Positions
+Put_Line( "First enumerated is " & color'first'img );
+Put_Line( "Last enumerated is " & color'last'img );
+Put_Line( "Mica is in position" & color'pos( red )'img );
+Put_Line( "The third enumerated is " & color'val(2)'img );
 
 
+-- Float
+Put_Line( "The smallest float is" & float'small'img );
+Put_Line( "The largest float is" & float'large'img );
+Put_Line( "The number of digits in float is" &
+    integer'image(float'digits) );
+Put_Line( "The size of the mantissa in bits is" &
+    float'mantissa'img );
+Put_Line( "However, the CPU's mantissa is" &
+    float'machine_mantissa'img );
 
 Access - access value for an identifier
 
